@@ -24,7 +24,7 @@ The Forum application may get expanded by following features:
 - Profile customization (Banner, badges, ...)
 
 ## Architecture
-The Forum application is built using a microservices architecture with the following components:
+The Forum application is built using a Monolithic architecture with the following components:
 
 - [[Frontend: SvelteKit|SvelteKit]]
 - [[Backend: Java Spring Boot|Java Spring Boot]]
