@@ -1,9 +1,8 @@
-# Header 
+# REST API
 :warning: **Authorization Header**: All requests must contain a Authorization Header apart from login/register requests.
 
 `Authorization` `Bearer {JWT-Token}`
 
-# Posts
 ## Create new Posts 
 ### Request
 
