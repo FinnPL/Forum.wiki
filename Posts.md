@@ -1,5 +1,5 @@
 # REST API
-:warning: **Authorization Header**: All requests must contain a Authorization Header apart from login/register requests.
+:warning: **Authorization Header**: All requests must contain a Authorization Header.
 
 `Authorization` `Bearer {JWT-Token}`
 
