@@ -23,7 +23,7 @@ The Forum application may get expanded by following features:
 - Sort posts by various criteria
 - Profile customization (Banner, badges, ...)
 
-## [[Architecture|Overview]]
+## Architecture
 The Forum application is built using a microservices architecture with the following components:
 
 - Frontend: SvelteKit
