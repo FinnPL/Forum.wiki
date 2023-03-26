@@ -1,24 +1,32 @@
-# GHSE-Forum-Documentation
-## Introduction
+# Overview
 
-This Wiki provides an overview of the Forum application built with Java Spring, SvelteKit, MySQL, Grafana and Prometheus. The Forum application is designed to provide users with a platform to discuss various topics and share their opinions.
-This page provides a concise overview of the Forum for further information visit the other pages of the documentation.
+## Entity Relationship Diagram
+```mermaid
+    erDiagram
+    User {
+        UUID id  PK
+        string Username 
+        string Bio
+        String Password
+        Enum Role 
+    }
+    Post {
+        UUID id PK
+        UUID User FK
+        string Title
+        string Content
+        DateTime CreatedAt
+        Boolean edited
 
-## Features
-
-The Forum application comes with the following features:
-
-- User registration and login
-- Posts and comments 
-- Searching for Posts
-- Viewing user profiles
-
-## [Architecture](Architecture.md)
-
-The Forum application is built using a microservices architecture with the following components:
-
-- Frontend: SvelteKit
-- Backend: Java Spring Boot
-- Database: MySQL
-- Metrics: Prometheus
-- Monitoring: Grafana
+    }
+    Comment {
+        UUID id PK
+        UUID User FK
+        UUID Post FK
+        string Content
+        DateTime CreatedAt
+    }
+    User ||--o{ Post : "author"
+    User ||--o{ Comment : "author"
+    Post ||--o{ Comment : "comments"
+```
