@@ -16,7 +16,7 @@ The Forum application comes with the following features:
 
 ## Planned Features
 
-The Forum application will be expanded by following features:
+The Forum application may get expanded by following features:
 
 - Rate posts
 - Sort posts by various criteria
