@@ -27,7 +27,7 @@ The Forum application may get expanded by following features:
 The Forum application is built using a microservices architecture with the following components:
 
 - Frontend: SvelteKit
-- Backend: Java Spring Boot
+- [[Backend: Java Spring Boot|Java Spring Boot]]
 - [[Database: MySQL|SQL Database]]
 - Metrics: Prometheus
 - Monitoring: Grafana
