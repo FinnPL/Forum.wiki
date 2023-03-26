@@ -18,6 +18,7 @@ The Forum application comes with the following features:
 
 The Forum application may get expanded by following features:
 
+- User authentication with LDAP
 - Rate posts
 - Sort posts by various criteria
 - Profile customization (Banner, badges, ...)
