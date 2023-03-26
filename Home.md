@@ -1,4 +1,3 @@
-# GHSE-Forum-Documentation
 ## Introduction
 
 This Wiki provides an overview of the Forum application built with Java Spring, SvelteKit, MySQL, Grafana and Prometheus. The Forum application is designed to provide users with a platform to discuss various topics and share their opinions.
