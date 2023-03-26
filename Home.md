@@ -11,6 +11,16 @@ The Forum application comes with the following features:
 - Posts and comments 
 - Searching for Posts
 - Viewing user profiles
+- Attatch files to posts
+- Upload profile picture
+
+## Planned Features
+
+The Forum application will be expanded by following features:
+
+- Rate posts
+- Sort posts by various criteria
+- Profile customization (Banner, badges, ...)
 
 ## [[Architecture|Architecture]]
 The Forum application is built using a microservices architecture with the following components:
@@ -20,3 +30,4 @@ The Forum application is built using a microservices architecture with the follo
 - Database: MySQL
 - Metrics: Prometheus
 - Monitoring: Grafana
+
