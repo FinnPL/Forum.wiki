@@ -12,8 +12,7 @@ The Forum application comes with the following features:
 - Searching for Posts
 - Viewing user profiles
 
-## [Architecture](Architecture.md)
-
+## [[Architecture|Architecture]]
 The Forum application is built using a microservices architecture with the following components:
 
 - Frontend: SvelteKit
