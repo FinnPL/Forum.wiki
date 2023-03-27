@@ -6,7 +6,7 @@
 ## Get User
 ### Request
 
-Endpoint: `POST` `/api/v1/user/` `{id}`
+Endpoint: `GET` `/api/v1/user/` `{id}`
 ### Response
 ```json
 {
@@ -19,7 +19,7 @@ Endpoint: `POST` `/api/v1/user/` `{id}`
 ## Search User
 ### Request
 
-Endpoint: `POST` `/api/v1/user/search/` `{query}/{page}`
+Endpoint: `GET` `/api/v1/user/search/` `{query}/{page}`
 ### Response
 ```json
 {
@@ -38,7 +38,7 @@ Endpoint: `POST` `/api/v1/user/search/` `{query}/{page}`
 ## Update Bio of User
 ### Request
 
-Endpoint: `POST` `/api/v1/user/update/` `{Bio}`
+Endpoint: `PUT` `/api/v1/user/update/` `{Bio}`
 ### Response
 ```json
 {
