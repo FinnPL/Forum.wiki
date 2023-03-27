@@ -1,4 +1,4 @@
-# REST API
+# REST API `/api/v1/comment/`
 :warning: **Authorization Header**: All requests must contain a Authorization Header.
 
 `Authorization` `Bearer {JWT-Token}`
@@ -6,7 +6,7 @@
 ## Create new Comment
 ### Request
 
-Endpoint: `POST` `/api/v1/post/add/`
+Endpoint: `POST` `/api/v1/comment/add/`
 ```json
 {
   "content": "String",
@@ -17,7 +17,7 @@ Endpoint: `POST` `/api/v1/post/add/`
 ## Get Comments of Post
 ### Request
 
-Endpoint: `GET` `/api/v1/post/get/` `{post_id}/{page}`
+Endpoint: `GET` `/api/v1/comment/get/` `{post_id}/{page}`
 
 ### Response
 ```json
