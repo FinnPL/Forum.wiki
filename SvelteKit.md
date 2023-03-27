@@ -28,7 +28,7 @@ https://user-images.githubusercontent.com/107917662/227999476-0764597d-553e-4cb2
 
 ### Example Post flowchart for posts with file upload
 The Post gets first created and then the image gets uploaded when an image exists
-```
+```mermaid
  flowchart TD
     A[User Presses Post Button] -->|Bearer Token Gets Automatically Added| B(Fetch POST Request)
     B --> C{Backend Response}
