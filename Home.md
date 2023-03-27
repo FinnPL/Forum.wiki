@@ -34,14 +34,10 @@ The Forum application is built using a Monolithic architecture with the followin
 
 ## Layer:
 
-![image](https://user-images.githubusercontent.com/77006988/227987805-9e95fa8a-ad2c-45e9-875b-6e0352c6b203.png)
-### Backend Structure:
- 
-![image](https://user-images.githubusercontent.com/77006988/227997018-1be7de6a-c1f0-4049-aadc-20730d8fa4a4.png)
+![image](https://user-images.githubusercontent.com/77006988/227997615-27dbd505-8ce1-4211-8c29-b5186d4812b0.png)
 
-
-### Sequence diagram
-#### New Post
+## Sequence diagram
+### New Post
 ```mermaid
 
 sequenceDiagram
