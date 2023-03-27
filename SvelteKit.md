@@ -16,7 +16,7 @@ https://user-images.githubusercontent.com/107917662/227999476-0764597d-553e-4cb2
 
 
 
-### Example Post flowchart, used by all Post/Put request but login/register & file upload
+### Example Post flowchart, used by comments
 ```mermaid
  flowchart TD
     A[User Presses Post Button] -->|Bearer Token Gets Automatically Added| B(Fetch POST Request)
@@ -27,9 +27,7 @@ https://user-images.githubusercontent.com/107917662/227999476-0764597d-553e-4cb2
 ```
 
 ### Example Post flowchart for posts with file upload
-The Post gets first created and then the image gets uploaded
-
-https://user-images.githubusercontent.com/107917662/227999905-5a0fb74d-3350-40ca-9cf4-e063c3dc9113.mp4
+The Post gets first created and then the image gets uploaded when an image exists
 
  flowchart TD
     A[User Presses Post Button] -->|Bearer Token Gets Automatically Added| B(Fetch POST Request)
