@@ -7,7 +7,7 @@
     C --> F[Login Succesful/Register Succesful]
     C --> G[Invalid Input]
     F --> X[Frontend Receives UserID, Username, token]
-    X --> Z[Saves Them in Cookies]
+    X --> Z[Saves Them In Cookies]
 
 ```
 
