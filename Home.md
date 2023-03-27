@@ -34,8 +34,7 @@ The Forum application is built using a Monolithic architecture with the followin
 
 ### Layer
 
-![image](https://user-images.githubusercontent.com/77006988/227987534-46ea297f-0ff2-40ee-bf92-aa79ba85385f.png)
-
+![image](https://user-images.githubusercontent.com/77006988/227987805-9e95fa8a-ad2c-45e9-875b-6e0352c6b203.png)
 
 ### Sequence diagram
 #### New Post
