@@ -1,4 +1,4 @@
-# REST API
+# REST API `/api/v1/admin`
 :warning: **Authorization Header**: All requests must contain a Authorization Header.
 
 `Authorization` `Bearer {JWT-Token}`
