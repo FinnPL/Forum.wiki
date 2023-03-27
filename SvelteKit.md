@@ -28,7 +28,7 @@ https://user-images.githubusercontent.com/107917662/227999476-0764597d-553e-4cb2
 
 ### Example Post flowchart for posts with file upload
 The Post gets first created and then the image gets uploaded when an image exists
-
+```
  flowchart TD
     A[User Presses Post Button] -->|Bearer Token Gets Automatically Added| B(Fetch POST Request)
     B --> C{Backend Response}
@@ -36,7 +36,7 @@ The Post gets first created and then the image gets uploaded when an image exist
     C --> F[403->Userid Expired]
     C --> G[Invalid Input]
     D --> X[Fetch Post Request With Image To Existing Post]
-
+```
 https://user-images.githubusercontent.com/107917662/227999757-8381b2bb-8c8f-49e4-9aab-5e7547cfbd2e.mp4
 
 ### Example Get Flow for all Get Request
