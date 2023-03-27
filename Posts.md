@@ -27,7 +27,7 @@ Endpoint: `POST` `/api/v1/post/add`
 }
 ```
 
-## Create new Posts 
+## Get Posts 
 ### Request
 
 Endpoint: `GET` `/api/v1/post/` `{id}`
