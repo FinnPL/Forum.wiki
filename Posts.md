@@ -81,7 +81,7 @@ Endpoint: `PUT` `/api/v1/post/` `{id}`
 }
 ```
 
-## 
+## Search Posts
 ### Request
 
 Endpoint: `GET` `/api/v1/post/search/` `{query}/{page}`
