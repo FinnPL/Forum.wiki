@@ -13,3 +13,4 @@ This document outlines the technical specifications for a forum that allows user
 5. Database: The forum will use MySQL as its database management system to store user data and forum content.
 
 6. User authentication: The forum will use secure methods for user authentication such as hashing passwords.
+7. Monitoring and maintenance: Performance can be monitored via a Grafana dashboard. A shell script is included for easy installation with Docker Compose.
