@@ -6,7 +6,7 @@
 ## Create new Posts 
 ### Request
 
-Endpoint: `POST` `/api/v1/post/add`
+Endpoint: `POST` `/api/v1/post`
 ```json
 {
   "title": "String",
@@ -48,7 +48,7 @@ Endpoint: `GET` `/api/v1/post/` `{id}`
 ## Delete Posts 
 ### Request
 
-Endpoint: `DELETE` `/api/v1/post/del/` `{id}`
+Endpoint: `DELETE` `/api/v1/post/` `{id}`
 
 ### Response
 ```json
