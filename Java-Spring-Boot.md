@@ -1,5 +1,6 @@
 ## Structure 
-![image](https://user-images.githubusercontent.com/77006988/227998618-90be8f19-2183-4038-8c9c-e8a6bbabbf68.png)
+![image](https://user-images.githubusercontent.com/77006988/230793415-495f6b8d-db96-419d-9c60-357f2b0518b5.png)
+
 ## Example Sequence Diagram for Adding new Post
 ```mermaid
 sequenceDiagram
