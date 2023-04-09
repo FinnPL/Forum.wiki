@@ -6,18 +6,28 @@
 ## Create new Comment
 ### Request
 
-Endpoint: `POST` `/api/v1/comment/add/`
+Endpoint: `POST` `/api/v1/comment`
 ```json
 {
   "content": "String",
   "post_id": "UUID"
 }
 ```
+### Response
+```json
+{
+  "id": "UUID",
+  "content": "String",
+  "user_id": "UUID",
+  "user_name": "String",
+  "date": "Datetime",
+}
+```
 
 ## Get Comments of Post
 ### Request
 
-Endpoint: `GET` `/api/v1/comment/get/` `{post_id}/{page}`
+Endpoint: `GET` `/api/v1/comment/` `{post_id}/{page}`
 
 ### Response
 ```json
