@@ -13,3 +13,6 @@ This document outlines the requirements for a forum that allows users to registe
 5. Attach files to posts: The forum must allow users to attach files (such as images or documents) to their posts.
 
 6. Upload profile picture: The forum must allow users to upload a profile picture that will be displayed on their user profile.
+
+7. Monitoring and maintenance: The forum must have monitoring and maintenance processes in place to ensure its ongoing availability and reliability.
+
