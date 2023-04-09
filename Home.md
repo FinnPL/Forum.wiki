@@ -22,18 +22,8 @@ The Forum application may get expanded by following features:
 - Profile customization (Banner, badges, ...)
 
 # [[Technical product specifications|Technical Product Specifications: Forum]]
-## Sequence diagram
-### New Post
-```mermaid
 
-sequenceDiagram
-    Frontend->>PostController: Add new post request
-    PostController->>PostService: Add new post
-    PostService->>PostRepository: Save post
-    PostRepository-->>PostService: 
-    PostService-->>PostController: 
-    PostController-->>Frontend: Return Postresponse as Responseentity
-```
+
 
 # Architecture
 The Forum application is built using a Monolithic architecture with the following components:
@@ -48,6 +38,15 @@ The Forum application is built using a Monolithic architecture with the followin
 
 ![image](https://user-images.githubusercontent.com/77006988/230127615-9b30081f-4c7d-412b-9501-27c70ba9b5da.png)
 
+```mermaid
 
+sequenceDiagram
+    Frontend->>PostController: Add new post request
+    PostController->>PostService: Add new post
+    PostService->>PostRepository: Save post
+    PostRepository-->>PostService: 
+    PostService-->>PostController: 
+    PostController-->>Frontend: Return Postresponse as Responseentity
+```
 
 
