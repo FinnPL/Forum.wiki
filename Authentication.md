@@ -22,7 +22,7 @@ Endpoint: `POST` `/api/v1/auth/register`
 ## LogIn
 ### Request
 
-Endpoint: `POST` `/api/v1/auth/register`
+Endpoint: `POST` `/api/v1/auth/login`
 ```json
 {
   "user_name": "String",
