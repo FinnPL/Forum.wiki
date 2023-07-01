@@ -35,6 +35,7 @@ The Forum application is built using a Monolithic architecture with the followin
 - [[Monitoring: Grafana|Grafana]]
 ## Docker Compose:
 
+![docker](https://github.com/FinnPL/Forum/assets/108749108/faed0611-9608-4554-980e-86a764e29212)
 
 ## Layer:
 
