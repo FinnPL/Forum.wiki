@@ -30,7 +30,7 @@ The Forum application is built using a Monolithic architecture with the followin
 
 - [[Frontend: SvelteKit|SvelteKit]]
 - [[Backend: Java Spring Boot|Java Spring Boot]]
-- [[Database: MySQL|SQL Database]]
+- [[Database: MariaDB|SQL Database]]
 - [[Metrics: Prometheus|Prometheus]]
 - [[Monitoring: Grafana|Grafana]]
 ## Docker Compose:
