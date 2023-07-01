@@ -33,6 +33,8 @@ The Forum application is built using a Monolithic architecture with the followin
 - [[Database: MySQL|SQL Database]]
 - [[Metrics: Prometheus|Prometheus]]
 - [[Monitoring: Grafana|Grafana]]
+## Docker Compose:
+
 
 ## Layer:
 
@@ -41,7 +43,7 @@ The Forum application is built using a Monolithic architecture with the followin
 ```mermaid
 
 sequenceDiagram
-    Frontend->>PostController: Add new post request
+    Frontend->>PostController: Add new post API request
     PostController->>PostService: Add new post
     PostService->>PostRepository: Save post
     PostRepository-->>PostService: 
