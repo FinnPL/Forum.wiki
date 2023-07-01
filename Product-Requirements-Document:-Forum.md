@@ -14,5 +14,5 @@ This document outlines the requirements for a forum that allows users to registe
 
 6. Upload profile picture: The forum must allow users to upload a profile picture that will be displayed on their user profile.
 
-7. Monitoring and maintenance: The forum must have monitoring and maintenance processes in place to ensure its ongoing availability and reliability.
+7. Monitoring: The forum must have monitoring processes in place to ensure its ongoing availability and reliability.
 
