@@ -6,7 +6,7 @@ This document outlines the technical specifications for a forum that allows user
 
 2. Back-end: The forum will use Java as the programming language and Spring Boot as the framework to develop the REST API for the back-end.
 
-3. Web App: The web interface will be developed using SvelteKit as the framework, TypeScript as the programming language, and Bootstrap as the CSS library.
+3. Web App: The web interface will be developed using SvelteKit as the framework, TypeScript as the programming language, and Tailwind as the CSS library.
 
 4. Mobile App: The mobile interface will be developed using Flutter as the framework.
 
