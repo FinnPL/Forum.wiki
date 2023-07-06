@@ -57,7 +57,6 @@ Status whether you are logged in.
 ```mermaid
 stateDiagram-v2
     [*] --> Login
-    Login --> [*]
     Login --> Using
     Using --> Login
     Using --> LogOut
