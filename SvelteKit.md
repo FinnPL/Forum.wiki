@@ -53,7 +53,7 @@ sequenceDiagram
     Forum_Frontend-->>Joe: Shows posts about "school"
 ```
 
-Status whether you are logged in
+Status whether you are logged in.
 ```mermaid
 stateDiagram-v2
     [*] --> Login
