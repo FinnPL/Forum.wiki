@@ -40,3 +40,15 @@ sequenceDiagram
     Forum_Backend-->>Forum_Frontend: response with post id
     Forum_Frontend-->>Joe: redirection to post
 ```
+
+Sequence Diagram about searching for "school".
+```mermaid
+sequenceDiagram
+    actor Joe
+    participant Forum_Frontend
+    participant Forum_Backend  
+    Joe->> Forum_Frontend: searches posts about "school"
+    Forum_Frontend->> Forum_Backend: request list of posts with search parameter "school"
+    Forum_Backend-->>Forum_Frontend: response with list of posts containing "school"
+    Forum_Frontend-->>Joe: Shows posts about "school"
+```
