@@ -53,14 +53,4 @@ sequenceDiagram
     Forum_Frontend-->>Joe: Shows posts about "school"
 ```
 
-Status whether you are logged in.
-```mermaid
-stateDiagram-v2
-    [*] --> Login
-    Login --> Using
-    Using --> Login
-    Using --> LogOut
-    LogOut --> [*]
-```
-
 
