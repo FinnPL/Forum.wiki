@@ -1,3 +1,7 @@
+We chose MariaDB as the database for the forum because it is a powerful, reliable, and scalable relational database. Being an open-source database with an active community, it ensures continuous development and support. Its compatibility and seamless integration with the existing technology stack of the forum were additional reasons for its selection.
+
+Using the JPA (Java Persistence API) Entity Manager, the following tables are automatically created for the entity classes:
+
 ## Entity Relationship Diagram
 ```mermaid
     erDiagram
