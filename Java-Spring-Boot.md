@@ -47,7 +47,7 @@ sequenceDiagram
 >| [[Posts\|Posts]] | [[User\|User]] | [[Comment\|Comment]] | [[FileData\|FileData]] | [[Admin\|Admin]] | [[Authentication\|Authentication]] |
 >|------------------|----------------|----------------------|------------------------|------------------|------------------|
 
-To facilitate data exchange between the client and server, the server provides an API (Application Programming Interface). The Schoolforum operates using a RESTful API, which enables the client to retrieve, create, update, or delete information through specific endpoints.
+To facilitate data exchange between the client and server, the server provides an API. The Schoolforum operates using a RESTful API, which enables the client to retrieve, create, update, or delete information through specific endpoints.
 
 The communication between the client and server occurs over the HTTP protocol. The API utilizes various HTTP methods such as GET, POST, PUT, and DELETE to perform the desired operations. These methods correspond to retrieving data, creating new data, updating existing data, and deleting data, respectively.
 
