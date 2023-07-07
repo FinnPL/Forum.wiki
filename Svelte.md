@@ -1,3 +1,9 @@
+We have chosen Svelte as our framework of choice because it offers several advantages. With Svelte, we can develop high-quality web applications that provide an impressive user experience.
+
+The unique feature of Svelte is that the code is optimized during the build process to create faster and leaner applications. This allows us to ensure that our application runs smoothly and responds quickly to user interactions. Svelte is a compiler, which enables a particularly good developer experience, setting it apart from most conventional frameworks.
+
+The syntax of Svelte requires little initial familiarization, as it is intuitive and quick to learn. Through the clear separation of HTML, CSS, and JavaScript or TypeScript, we can structure our code well and maintain and expand it more easily.
+
 Sequence Diagram about GHSE Authentication.
 ```mermaid
 sequenceDiagram
