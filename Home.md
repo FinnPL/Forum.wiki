@@ -21,7 +21,7 @@ The Forum application may get expanded by following features:
 - Sort posts by various criteria
 - Profile customization (Banner, badges, ...)
 
-# [[Technical product specifications|Technical Product Specifications: Forum]]
+# Technical product specifications
 
 
 
