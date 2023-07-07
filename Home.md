@@ -3,7 +3,7 @@
 This Wiki provides an overview of the Forum application built with Java Spring, SvelteKit, SQL, Grafana and Prometheus. The Forum application is designed to provide users with a platform to discuss various topics and share their opinions.
 This page provides a concise overview of the Forum for further information visit the other pages of the documentation.
 
-# [[Product Requirements|Product Requirements Document: Forum]]
+# Product Requirements
 
 The Forum application comes with the following features:
 
