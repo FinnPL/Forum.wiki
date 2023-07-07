@@ -11,7 +11,7 @@ sequenceDiagram
     Joe->>Forum_Frontend:Sets password
     Forum_Frontend->>Forum_Backend: Sends data with signature
     Forum_Backend-->>Forum_Frontend: Sends token
-    Note right of Forum_Backend: Data get verified with signature
+    Note right of Forum_Backend: Data gets verified with signature
     Forum_Frontend-->>Joe:Registration succesful
     Note right of Joe: Joe is logged in
 ```
