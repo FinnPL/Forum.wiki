@@ -52,19 +52,3 @@ The Prometheus container is responsible for collecting and storing metrics relat
 
 The Grafana container provides a visualization and monitoring interface for the Schoolforum application. Grafana is an open-source analytics and monitoring platform that allows users to create interactive dashboards and visualizations based on data from various sources, including Prometheus. It enables real-time monitoring, data exploration, and alerting for the system.
 
-## Layer:
-
-![image](https://user-images.githubusercontent.com/77006988/230127615-9b30081f-4c7d-412b-9501-27c70ba9b5da.png)
-
-```mermaid
-
-sequenceDiagram
-    Frontend->>PostController: Add new post API request
-    PostController->>PostService: Add new post
-    PostService->>PostRepository: Save post
-    PostRepository-->>PostService: 
-    PostService-->>PostController: 
-    PostController-->>Frontend: Return Postresponse as Responseentity
-```
-
-
